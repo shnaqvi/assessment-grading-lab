@@ -129,7 +129,8 @@ Part maxima (24 total): 1=2, 2a=2, 2b=2, 2c=1, 3=2, 4=2, 5a=1, 5b=1, 5c=2, 5d=1,
 
   <div class="grading-step" id="2-propose-a-grade">
     <h3 id="propose">2. Propose a grade</h3>
-    <p>Use the <a href="#start-with-plain-language-grading">same grading prompt</a> with the three full PDFs in two fresh chats. Add the approved rubric to B1. Save both reports before opening the reference.</p>
+    <p>For a rubric-guided grade in Codex, attach the blank quiz, answer key, handwritten submission, and approved rubric. For the paired baseline, continue using the <a href="#start-with-plain-language-grading">same opening prompt</a> for both runs.</p>
+    <blockquote data-copy="Provisional grade prompt">Grade the handwritten work using the blank quiz, answer key, and approved rubric. For each part, give a provisional score, quote the work you used, and explain the score briefly. Flag anything unclear for teacher review.</blockquote>
   </div>
 
   <div class="grading-step" id="3-verify-the-evidence-and-write-feedback">
@@ -140,8 +141,10 @@ Part maxima (24 total): 1=2, 2a=2, 2b=2, 2c=1, 3=2, 4=2, 5a=1, 5b=1, 5c=2, 5d=1,
 
   <div class="grading-step" id="4-try-margin-annotations--optional">
     <h3 id="annotation">4. Annotate and inspect the PDF in Codex</h3>
-    <p>Give Codex the complete two-page submission and the saved B1 report. Check the Q5b highlight and comment together.</p>
-    <blockquote data-copy="PDF annotation prompt">Use the complete submission PDF and saved B1 report to make a new annotated PDF. Preserve every original page and provisional score. Put short comments and scores in an added margin, highlight only the exact supporting work, and flag unresolved parts for teacher review. Render and inspect every page for readable work, accurate highlights, overlapping notes, and matching scores. Fix any layout or placement issues and render again. Return the PDF and tell me what you checked or changed.</blockquote>
+    <p>Use the JSON prompt after grading and keep the recorded scores, or pair it with the grading prompt to get JSON in the same pass.</p>
+    <blockquote data-copy="Structured grading response prompt">Save the grades as grading.json. For each part, include its ID, page, points possible, score, evidence, reason, and a short comment for the student. Use null for scores needing review. Add the vertical position of the margin note and a tight highlight box when you can locate the evidence. Measure positions from 0 to 1 from the page’s top left. Skip the highlight if you’re unsure.</blockquote>
+    <p>Give Codex the saved JSON and the complete submission PDF. Check the Q5b highlight and comment together.</p>
+    <blockquote data-copy="PDF annotation prompt">Use grading.json and the handwritten PDF to make a separate annotated copy. Use a script to put the saved scores and comments in an added margin. Highlight only the saved boxes. Keep the handwriting readable, preserve the scores, and label unresolved items for teacher review.</blockquote>
   </div>
 
   <div class="grading-step" id="5-measure-the-baseline--project-checkpoint-upcoming">
