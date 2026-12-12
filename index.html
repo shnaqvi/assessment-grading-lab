@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop resources | Rethinking Education in the Age of AI</title>
+<script src="links.js" defer></script>
+<script src="resources.js" defer></script>
+<meta name="description" content="Workshop activities, copyable ChatGPT prompts and synthetic assessment materials for educators.">
+<style>
+:root { color-scheme: dark; color: #f6f7f9; background: #14181e; font: 17px/1.55 "Helvetica Neue", Arial, sans-serif; }
+body { max-width: 800px; margin: 3.5rem auto; padding: 0 1.25rem; }
+h1,h2,h3 { line-height: 1.1; }
+h1,h2 { font-family: Georgia, serif; font-weight: 500; }
+h1 { font-size: clamp(2.35rem, 8vw, 4.25rem); margin: .5rem 0; letter-spacing: -.045em; }
+h2 { font-size: 1.9rem; }
+section { border-top: 1px solid #52616d; margin-top: 2rem; padding-top: .35rem; }
+a { color: #80c9fa; text-underline-offset: .2em; }
+nav { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+blockquote { border-left: 3px solid #80c9fa; background: #e8eef2; color: #1b2b39; padding: .9rem 1rem; margin: .65rem 0; white-space: pre-line; }
+details { margin: 1rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+.copy-row { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin-bottom: 1rem; }
+button { font: inherit; color: inherit; background: #242d36; border: 1px solid #6d8491; border-radius: .3rem; padding: .2rem .65rem; cursor: pointer; }
+.quick-links { display: flex; align-items: center; flex-wrap: wrap; gap: .95rem; }
+.primary { background: #80c9fa; color: #102331; padding: .45rem .7rem; border-radius: .3rem; font-weight: 600; text-decoration: none; }
+.grading-nav { margin: 1rem 0 1.5rem; }
+.grading-step { border-top: 1px solid #52616d; margin-top: 1.8rem; }
+:focus-visible { outline: 3px solid #80c9fa; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rethinking Education in the Age of AI</h1>
+  <p>Try an AI tutoring activity and work through the Assessment Grading Lab. Copy a prompt, then paste it into a new ChatGPT chat.</p>
+  <p>Workshop resources from Salman Naqvi</p>
+  <p class="quick-links"><a class="primary" href="#grading">Start the grading lab</a> <a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a></p>
+  <p><a data-link="drive" hidden>Workshop files</a> <a data-link="slido" hidden>Join the polls</a></p>
+</header>
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#system">Education system</a><a href="#students">Student practice</a><a href="#educators">Educator workflows</a><a href="#grading">Grading exercise</a></nav>
+<main>
+<section id="research">
+  <h2>Research</h2>
+  <ul>
+    <li><a href="https://about.commonsensemedia.org/sites/default/files/research-reports/commonsensemedia_teensaischoolworkskills_2026.pdf">Common Sense Media survey on teen AI use</a></li>
+    <li><a href="https://cepr.org/publications/dp21577">Strömberg, Lei and Wu on homework and closed-book exams</a></li>
+    <li><a href="https://doi.org/10.1073/pnas.2422633122">Bastani et al. on assisted practice and unaided exams</a></li>
+    <li><a href="https://www.nature.com/articles/s41598-025-97652-6.pdf">Kestin et al. on AI tutoring in undergraduate physics</a></li>
+  </ul>
+</section>
+<section id="system">
+  <h2>Education system</h2>
+  <p>Choose an assignment you teach. What should students formulate, explain or judge on their own? How could they show that ability in a new setting?</p>
+  <p><a href="https://ee263.stanford.edu/archive/263homework.pdf#page=84">Stanford EE263 population dynamics example</a></p>
+</section>
+<section id="students">
+  <h2>Student practice</h2>
+  <p>A school has 100 closed lockers. Student n toggles every nth locker, starting at locker n. The students take turns from 1 through 100. Which lockers remain open, and why?</p>
+  <h3>Group A</h3>
+  <blockquote data-copy="Group A prompt">A school has 100 closed lockers. Student n toggles every nth locker, starting at locker n. The students take turns from 1 through 100. Solve the problem and explain why the remaining lockers are open.</blockquote>
+  <h3>Group B</h3>
+  <blockquote data-copy="Group B prompt">A school has 100 closed lockers. Student n toggles every nth locker, starting at locker n. The students take turns from 1 through 100. Which lockers remain open, and why? Guide me one question at a time. Start by asking what I tried. Give the smallest hint that will help me continue, then wait for my attempt.</blockquote>
+  <details>
+    <summary>Prompts to adapt for your own course</summary>
+    <blockquote data-copy="Curriculum tutor prompt">Use the supplied course objective and materials. Ask what I have tried. Give one small hint that stays within the course scope, then wait. Finish by offering a related problem I can solve unaided.</blockquote>
+    <blockquote data-copy="Practice question prompt">Generate two practice items aligned with the supplied objective and grade level. Vary the context, include solutions separately, and explain how each item checks the objective.</blockquote>
+    <blockquote data-copy="FRQ analysis prompt">Using the released official free-response questions I provide, identify recurring reasoning demands and give question identifiers for each pattern. Distinguish observed patterns from predictions about future exams.</blockquote>
+    <blockquote data-copy="Scoring guidelines prompt">Using the official scoring guidelines I supply, explain what earns each point. Show where an alternate method can earn credit and cite the rule for each claim.</blockquote>
+    <blockquote data-copy="Study guide prompt">Create a short study guide from the supplied materials. Include flashcards for definitions and worked contrasts for common errors. Keep the answers separate from the recall prompts.</blockquote>
+    <blockquote data-copy="Visualization prompt">Represent the relationship with a graph, table, equation and scenario. Pick one input that appears in all four views. Ask me to predict its output before revealing the result.</blockquote>
+    <blockquote data-copy="Adaptive practice prompt">Give one question on the target skill. Ask me to show reasoning. If I make an error, ask a prerequisite question before deciding what to practice next.</blockquote>
+  </details>
+</section>
+<section id="educators">
+  <h2>Educator workflows</h2>
+  <blockquote data-copy="Educator prompt">Choose one learning objective. Draft a practice question, a correct solution and a plausible incorrect approach. Show the visible evidence that would distinguish the approaches and suggest one prerequisite question.</blockquote>
+  <p><a href="https://apcentral.collegeboard.org/courses/ap-precalculus">AP Precalculus course resources</a></p>
+</section>
+<section id="grading">
+  <h2 id="ai-powered-assessment-grading-lab">AI-Powered Assessment Grading Lab</h2>
+  <p>Try a grading decision, make the rule explicit, and turn the decision into student feedback. The library example uses invented work.</p>
+  <nav class="grading-nav" aria-label="Grading steps">
+    <a href="#start-with-plain-language-grading">Try a grade</a><a href="#rubric">1. Rubric</a><a href="#propose">2. Grade</a><a href="#verify">3. Verify</a><a href="#annotation">4. Annotate</a><a href="#comparison">5. Compare</a><a href="#improve">6. Improve</a>
+  </nav>
+  <p><a href="inputs.md" download>Download the library inputs</a></p>
+  <p>The library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. During which interval did people stop coming in?</p>
+  <blockquote>“You can’t tell. Three people could come in and three could leave between 3:15 and 3:30, so the count would still be 30.”</blockquote>
+  <p>Score the synthetic response out of one point. Underline your evidence and explain the score in one sentence.</p>
+
+  <div class="grading-step">
+    <h3 id="start-with-plain-language-grading">Start with plain-language grading</h3>
+    <blockquote data-copy="Plain-language grading prompt">Grade this synthetic response using the question and practice key. Give a score out of 1, explain it using the student’s words, and flag anything that needs teacher review.
+
+Question: A school library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. During which interval did people stop coming in?
+Practice key: 3:15–3:30.
+Synthetic response: “You can’t tell. Three people could come in and three could leave between 3:15 and 3:30, so the count would still be 30.”</blockquote>
+    <p>Save the score before reading the reference. Once you have an agreed rubric, start a fresh chat, add the rubric to the same inputs, and repeat the prompt.</p>
+    <details>
+      <summary>Planning and implementation prompts</summary>
+      <blockquote data-copy="Planning prompt">Design a small grading trial on synthetic responses. Specify the scoring decision, the evidence a teacher must verify, the failure that triggers review, and how we will measure grade agreement and teacher verification time.</blockquote>
+      <blockquote data-copy="Codex implementation prompt">Implement a synthetic grading pilot from the supplied assessment and teacher-reviewed rubric. Return a proposed score, the criterion, a verbatim evidence quote and any uncertainty. Keep grader inputs isolated from reference scores and peer predictions. Save compact outputs for separate evaluation.</blockquote>
+    </details>
+  </div>
+
+  <div class="grading-step" id="1-draft-a-rubric">
+    <h3 id="rubric">1. Draft a rubric</h3>
+    <blockquote data-copy="Rubric prompt">The library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. The question asks when people stopped coming in. The practice key says 3:15–3:30. Draft a one-point rubric and explain what the headcounts establish. Suggest two reasonable student responses and ask me which deserve credit. Test your draft rule on the keyed answer, the bare claim “You can’t tell,” and a response that explains that three people could come in and three could leave. Ask me to approve the wording before grading.</blockquote>
+    <p>Once you have discussed the rule, compare it with the <a href="rubric.md" download>example rubric</a>.</p>
+    <details>
+      <summary>Download the rubric-writing guides</summary>
+      <ul><li><a href="teacher-rubric-guide.md" download>Teacher rubric guide</a></li><li><a href="college-board-rubric-guide.md" download>AP Precalculus scoring guide notes</a></li><li><a href="rubric-writing-guide.md" download>Combined rubric-writing guide</a></li></ul>
+    </details>
+  </div>
+
+  <div class="grading-step" id="2-propose-a-grade">
+    <h3 id="propose">2. Propose a grade</h3>
+    <p>In a fresh ChatGPT chat, attach the <a href="inputs.md" download>library inputs</a> and your approved rubric, or use the <a href="rubric.md" download>example rubric</a> for practice. Save the result before opening the worked example.</p>
+    <blockquote data-copy="Provisional grade prompt">Grade the supplied synthetic response using the question, practice key and attached rubric. Return the part ID, maximum points, provisional score, a verbatim quote from the response and a short scoring reason. Flag any decision you cannot resolve from the evidence.</blockquote>
+  </div>
+
+  <div class="grading-step" id="3-verify-the-evidence-and-write-feedback">
+    <h3 id="verify">3. Verify the evidence and write feedback</h3>
+    <p>After saving your grade, open the <a href="worked-example.md" download>worked example</a>. Use it with your saved grade in a separate chat for review.</p>
+    <blockquote data-copy="Verification and feedback prompt">Compare my saved grade with the supplied reference. Quote the evidence that supports or changes the award. Ask me to confirm the decision, then draft one sentence of feedback for the student.</blockquote>
+  </div>
+
+  <div class="grading-step" id="4-try-margin-annotations--optional">
+    <h3 id="annotation">4. Try margin annotations</h3>
+    <p>Use the library response for text feedback. Try the PDF prompt when the facilitator supplies a synthetic handwritten page.</p>
+    <blockquote data-copy="Grading and annotation prompt">Apply the supplied teacher-approved rubric to the synthetic response. Propose a score, identify the criterion and quote the exact visible evidence. Draft a short margin comment that tells the learner what their work shows. Flag any uncertainty for the teacher.</blockquote>
+    <blockquote data-copy="Optional PDF annotation prompt">Use the saved grades and the supplied synthetic page images to make an annotated PDF. Place scores and short comments in an added margin. Highlight only the exact work being discussed. Keep the original writing readable and label unresolved parts for teacher review.</blockquote>
+  </div>
+
+  <div class="grading-step" id="5-measure-the-baseline--project-checkpoint-upcoming">
+    <h3 id="comparison">5. Measure the baseline</h3>
+    <p>Use the same synthetic assessment, response, key, model and settings in two fresh grading chats. Use the same prompt in both. Add the approved rubric only to B1. Save each prediction before opening the reference.</p>
+    <blockquote data-copy="Paired grading prompt">Grade the synthetic response in one pass using the supplied materials. Give the part ID, maximum points, provisional score or review flag, exact visible evidence, and a short reason. Return results in a table.</blockquote>
+    <p>In a separate evaluation chat, provide both predictions, the work, and the teacher-verified reference.</p>
+    <blockquote data-copy="Comparison prompt">Compare both predictions with the teacher-verified reference. Report exact agreement with its denominator, point error and any decisions left for review. Show one difference I can check against the visible evidence. Explain what the rubric changed and flag any decision the reference cannot resolve.</blockquote>
+  </div>
+
+  <div class="grading-step" id="6-improve-one-step--after-the-baseline">
+    <h3 id="improve">6. Improve one step</h3>
+    <blockquote data-copy="Improve one step prompt">Pick one failure from the baseline evidence. Change one step that could address it. Keep the other grading conditions fixed and show what changed in the next comparison. Once the design is fixed, test it on separate examples.</blockquote>
+  </div>
+</section>
+</main>
+</body>
+</html>
