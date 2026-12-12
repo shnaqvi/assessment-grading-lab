@@ -80,12 +80,12 @@ button { font: inherit; color: inherit; background: #242d36; border: 1px solid #
 </section>
 <section id="grading">
   <h2 id="ai-powered-assessment-grading-lab">AI-Powered Assessment Grading Lab</h2>
-  <p>Try the grading workflow with a blank assessment, its key, and a synthetic submission. Use the Quiz 01 Q5b materials below for a quick one-question practice run.</p>
+  <p>Grade all 18 parts of Quiz 01 from complete PDFs. We’ll look at one decision together in class, Q5b.</p>
   <h3 id="participant-materials">Participant materials</h3>
   <ul>
     <li><a data-link="driveQuiz" hidden>Full Quiz 01 and answer key in Google Drive</a></li>
-    <li><a href="inputs.md" download>Quiz 01 Q5b question, graph description, and key</a></li>
-    <li><a href="q5b-response.pdf" download>Workshop response PDF</a></li>
+    <li><a href="quiz-01-practice-submission.pdf" download>Complete synthetic submission PDF · 2 pages</a></li>
+    <li><a href="quiz-01-rubric.md" download>Full Quiz 01 rubric · 24 points</a> (use in B1)</li>
     <li><a href="https://apcentral.collegeboard.org/media/pdf/ap-precalculus-course-and-exam-description.pdf">AP Precalculus Course and Exam Description</a></li>
     <li><a href="https://apcentral.collegeboard.org/courses/ap-precalculus/exam/past-exam-questions">Released College Board questions and scoring materials</a></li>
   </ul>
@@ -99,26 +99,28 @@ button { font: inherit; color: inherit; background: #242d36; border: 1px solid #
   <nav class="grading-nav" aria-label="Grading steps">
     <a href="#start-with-plain-language-grading">Try a grade</a><a href="#rubric">1. Rubric</a><a href="#propose">2. Grade</a><a href="#verify">3. Verify</a><a href="#annotation">4. Annotate</a><a href="#comparison">5. Compare</a><a href="#improve">6. Improve</a>
   </nav>
-  <p><strong>Quiz 01 · Q5b.</strong> When did the amusement park stop admitting people? Use the blank question image shown by the facilitator, or the graph description below.</p>
+  <p><strong>Class discussion · Q5b.</strong> When did the amusement park stop admitting people? Use the question shown by the facilitator or <a href="inputs.md" download>download the question and graph description</a>.</p>
   <p>The park opens at 11 a.m. The occupancy graph starts at zero, rises to 4,000 after two hours, stays at 4,000 through hour five, then drops to zero at hour eight.</p>
   <blockquote>“The graph stays at 4,000 from 1 to 4 p.m. But people could still enter if the same number left, so there isn’t enough information to tell when admissions stopped.”</blockquote>
   <p>Score the response out of one point. Underline your evidence and explain the score to a partner.</p>
 
   <div class="grading-step">
     <h3 id="start-with-plain-language-grading">Start with plain-language grading</h3>
-    <blockquote data-copy="Plain-language grading prompt">Grade this response using the question, key, and point values. Give a score for each part and explain it using the student’s work. Flag any part that needs teacher review.</blockquote>
-    <p>Provide the assessment, key, point values, and practice submission. Save this first prediction as B0. In a fresh chat, repeat the same prompt with the same inputs and model settings. Add only the approved rubric and save that prediction as B1. Open the reference after both predictions are saved.</p>
+    <p>Attach the full blank quiz PDF, full answer key PDF, and complete two-page practice submission. Use this same prompt for both runs. Save B0 before opening a fresh chat for B1. Keep the PDFs and model settings the same and attach the full rubric in B1.</p>
+    <blockquote data-copy="Plain-language grading prompt">Grade the complete attached submission using every page of the blank quiz PDF, answer key PDF, and submission PDF. Apply the rubric if one is attached. Return one row per part with the part ID, page, points earned, maximum, visible evidence, and a short reason. Flag unreadable or conflicting work for teacher review and leave its score unresolved. Report the scored subtotal and any unresolved points separately.
+
+Part maxima (24 total): 1=2, 2a=2, 2b=2, 2c=1, 3=2, 4=2, 5a=1, 5b=1, 5c=2, 5d=1, 5e=1, 6a=1, 6b=1, 6c=1, 6d=1, 6e=1, 7a=1, 7b=1.</blockquote>
     <details>
       <summary>Planning and implementation prompts</summary>
-      <blockquote data-copy="Planning prompt">I teach [subject] and want to try AI-assisted grading on one synthetic handwritten submission. I have the blank assessment and an answer key. Help me clarify how I award partial credit, what evidence a grader should cite, and what I would send for teacher review. Ask me a few questions first, then write a brief I can paste into Codex. Start with drafting a rubric for my approval. After I approve it, the pilot should use the response, quiz, key, and rubric to propose a score for each part with page evidence and a reason. Keep these scores provisional until I verify them.</blockquote>
+      <blockquote data-copy="Planning prompt">I teach [subject] and want to try AI-assisted grading on one complete synthetic submission PDF. I have the full blank assessment PDF and answer key PDF. Ask how I handle partial credit, equivalent answers, and unclear work. Then write a short Codex brief to draft a rubric for approval and use it to propose evidence-backed scores for every part on every page. Keep all scores provisional until I verify them.</blockquote>
       <blockquote data-copy="Codex implementation prompt">Turn the grading part of that brief into a short prompt and save it as prompts/pilot-grading.md. Use this rubric’s actual part IDs and point totals. Specify the report columns and what to do with blank or unclear work. Show me the prompt before grading.</blockquote>
     </details>
   </div>
 
   <div class="grading-step" id="1-draft-a-rubric">
     <h3 id="rubric">1. Draft a rubric</h3>
-    <blockquote data-copy="Rubric prompt">Use the rubric-writing guide to draft a rubric from the designated blank assessment, answer key, and student-facing instructions. Check each answer independently against the rendered assessment. For each part, give its ID, maximum points, and the written evidence needed for full and partial credit. Include any meaningful equivalent methods, required forms, deductions, and carry-forward dependencies. Check the total, show a few synthetic borderline examples, and flag open scoring decisions for teacher approval.</blockquote>
-    <p>Approve the scoring rule before grading. For the one-question example, use the <a href="rubric.md" download>teacher-approved Q5b rubric</a>.</p>
+    <blockquote data-copy="Rubric prompt">Read the full blank quiz PDF and answer key PDF. Use the rubric-writing guide to draft criteria for every part. Check each keyed answer against the rendered quiz. State the maximum and the evidence needed for full and partial credit, including alternate methods and carry-forward credit where relevant. Verify the total and flag decisions for teacher approval. Include a borderline example for Q5b.</blockquote>
+    <p>Use the <a href="rubric-writing-guide.md" download>rubric-writing guide</a> to draft. Calibrate Q5b together, then use the <a href="quiz-01-rubric.md" download>full approved criteria</a> for the B1 run.</p>
     <details>
       <summary>Download the rubric-writing guides</summary>
       <ul><li><a href="teacher-rubric-guide.md" download>Teacher rubric guide</a></li><li><a href="college-board-rubric-guide.md" download>AP Precalculus scoring guide notes</a></li><li><a href="rubric-writing-guide.md" download>Combined rubric-writing guide</a></li></ul>
@@ -127,29 +129,25 @@ button { font: inherit; color: inherit; background: #242d36; border: 1px solid #
 
   <div class="grading-step" id="2-propose-a-grade">
     <h3 id="propose">2. Propose a grade</h3>
-    <p>In a fresh grading chat, provide the blank assessment, answer key, synthetic submission, and approved rubric. For the short example, use the <a href="inputs.md" download>Q5b inputs</a> and the <a href="rubric.md" download>approved Q5b rule</a>.</p>
-    <blockquote data-copy="Provisional grade prompt">Grade this response using the rubric. Return the part ID, maximum points, provisional score, an exact quote from the response, and a short scoring reason. Flag anything you cannot resolve from the evidence.</blockquote>
+    <p>Use the <a href="#start-with-plain-language-grading">same grading prompt</a> with the three full PDFs in two fresh chats. Add the approved rubric to B1. Save both reports before opening the reference.</p>
   </div>
 
   <div class="grading-step" id="3-verify-the-evidence-and-write-feedback">
     <h3 id="verify">3. Verify the evidence and write feedback</h3>
     <p>After saving the predictions, compare them with the teacher-verified reference in a separate review chat. The <a href="worked-example.md" download>worked Q5b review</a> is a sample reference.</p>
-    <blockquote data-copy="Verification and feedback prompt">Compare my proposed score with the reference. Identify the evidence that settles the award. Write one sentence of feedback for the student.</blockquote>
+    <blockquote data-copy="Verification and feedback prompt">Read the complete submission PDF and the saved grading report. For each part with a verified reference, compare the proposed score and the visible evidence with that reference. Identify any score, reading, or rubric disagreement and propose specific feedback tied to the work. List unresolved items for teacher review.</blockquote>
   </div>
 
   <div class="grading-step" id="4-try-margin-annotations--optional">
-    <h3 id="annotation">4. Try margin annotations</h3>
-    <p>Use a synthetic student-work PDF. The <a href="q5b-response.pdf" download>practice response PDF</a> is available for the Q5b example.</p>
-    <blockquote data-copy="Grading and annotation prompt">Use these handwritten pages, blank quiz, answer key, and rubric. Save a provisional score, page reference, and visible evidence for every part. Zoom in if a mark affects a score and is hard to read. Tell me which areas you enlarged and flag anything still unclear.</blockquote>
-    <blockquote data-copy="Optional PDF annotation prompt">Use the saved grades and page images to make an annotated PDF. Place scores and short comments in an added margin. Highlight only the exact work being discussed. Keep the original writing readable and label unresolved parts for teacher review.</blockquote>
+    <h3 id="annotation">4. Annotate and inspect the PDF in Codex</h3>
+    <p>Give Codex the complete two-page submission and the saved B1 report. Check the Q5b highlight and comment together.</p>
+    <blockquote data-copy="PDF annotation prompt">Use the complete submission PDF and saved B1 report to make a new annotated PDF. Preserve every original page and provisional score. Put short comments and scores in an added margin, highlight only the exact supporting work, and flag unresolved parts for teacher review. Render and inspect every page for readable work, accurate highlights, overlapping notes, and matching scores. Fix any layout or placement issues and render again. Return the PDF and tell me what you checked or changed.</blockquote>
   </div>
 
   <div class="grading-step" id="5-measure-the-baseline--project-checkpoint-upcoming">
     <h3 id="comparison">5. Measure the baseline</h3>
-    <p>Use the same assessment, answer key, point values, synthetic submission, model, and settings in two fresh grading chats. Use the same prompt in both. Add the approved rubric only to B1. Save each prediction before opening the reference.</p>
-    <blockquote data-copy="Paired grading prompt">Grade this response in one pass using the supplied materials. Give the part ID, maximum points, provisional score or review flag, exact visible evidence, and a short reason. Return results in a table.</blockquote>
-    <p>In a separate evaluation chat, provide both predictions, the work, and the teacher-verified reference.</p>
-    <blockquote data-copy="Comparison prompt">Compare both predictions with the verified scores. Report exact agreement, point error, and any items left for review. Show one difference I can check against the evidence.</blockquote>
+    <p>In a separate evaluation chat, provide the complete submission PDF and both saved reports. Use the <a href="worked-example.md" download>worked Q5b reference</a> for the in-class comparison.</p>
+    <blockquote data-copy="Comparison prompt">For the complete submission PDF, compare the saved B0 and B1 reports by part. List changes in score, evidence, or review flags. Check any parts with a verified reference against that reference. Start with Q5b and show the specific words or marks that support each decision. Report how many parts remain unresolved.</blockquote>
   </div>
 
   <div class="grading-step" id="6-improve-one-step--after-the-baseline">
