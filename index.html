@@ -84,34 +84,35 @@ Use a dark background, a blue trace, green markers, and readable parameter label
 </section>
 <section id="grading">
   <h2 id="ai-powered-assessment-grading-lab">AI-Powered Assessment Grading Lab</h2>
-  <p>Try a grading decision, make the rule explicit, and turn the decision into student feedback. The library example uses invented work.</p>
+  <p>Reproduce one scoring decision from Quiz 01, the AP Precalculus quiz used in the grading project. You’ll use the original question, its key, and the teacher-approved rule for Q5b. The practice response was written for this workshop.</p>
   <nav class="grading-nav" aria-label="Grading steps">
     <a href="#start-with-plain-language-grading">Try a grade</a><a href="#rubric">1. Rubric</a><a href="#propose">2. Grade</a><a href="#verify">3. Verify</a><a href="#annotation">4. Annotate</a><a href="#comparison">5. Compare</a><a href="#improve">6. Improve</a>
   </nav>
-  <p><a href="inputs.md" download>Download the library inputs</a></p>
-  <p>The library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. During which interval did people stop coming in?</p>
-  <blockquote>“You can’t tell. Three people could come in and three could leave between 3:15 and 3:30, so the count would still be 30.”</blockquote>
-  <p>Score the synthetic response out of one point. Underline your evidence and explain the score in one sentence.</p>
+  <p><a href="inputs.md" download>Download the Q5b inputs</a> · <a href="q5b-response.pdf" download>Download the workshop response PDF</a></p>
+  <p><strong>Quiz 01 · Q5b.</strong> When did the amusement park stop admitting people? Use the blank question image shown by the facilitator, or the graph description below.</p>
+  <p>The park opens at 11 a.m. The occupancy graph starts at zero, rises to 4,000 after two hours, stays at 4,000 through hour five, then drops to zero at hour eight.</p>
+  <blockquote>“The graph stays at 4,000 from 1 to 4 p.m. But people could still enter if the same number left, so there isn’t enough information to tell when admissions stopped.”</blockquote>
+  <p>Score the response out of one point. Underline your evidence and explain the score to a partner.</p>
 
   <div class="grading-step">
     <h3 id="start-with-plain-language-grading">Start with plain-language grading</h3>
-    <blockquote data-copy="Plain-language grading prompt">Grade this synthetic response using the question and practice key. Give a score out of 1, explain it using the student’s words, and flag anything that needs teacher review.
+    <blockquote data-copy="Plain-language grading prompt">Grade the response to Quiz 01 Q5b using the supplied question, key, and any attached scoring materials. Give a score out of 1, explain it using the response’s exact words, and flag anything that needs teacher review.
 
-Question: A school library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. During which interval did people stop coming in?
-Practice key: 3:15–3:30.
-Synthetic response: “You can’t tell. Three people could come in and three could leave between 3:15 and 3:30, so the count would still be 30.”</blockquote>
-    <p>Save the score before reading the reference. Once you have an agreed rubric, start a fresh chat, add the rubric to the same inputs, and repeat the prompt.</p>
+Quiz 01 Q5b asks when the amusement park stopped admitting people. The park opens at 11 a.m. The graph shows occupancy at 0 when the park opens, rising to 4,000 after two hours, staying at 4,000 through hour five, and falling to 0 at hour eight. The original key gives 1 p.m. Q5b is worth 1 point.
+
+Workshop response: “The graph stays at 4,000 from 1 to 4 p.m. But people could still enter if the same number left, so there isn’t enough information to tell when admissions stopped.”</blockquote>
+    <p>Save this first prediction as B0. In a fresh chat, repeat the same prompt with the same inputs and model settings. Add only the approved Q5b rubric and save that prediction as B1. Open the reference after both predictions are saved.</p>
     <details>
       <summary>Planning and implementation prompts</summary>
-      <blockquote data-copy="Planning prompt">Design a small grading trial on synthetic responses. Specify the scoring decision, the evidence a teacher must verify, the failure that triggers review, and how we will measure grade agreement and teacher verification time.</blockquote>
-      <blockquote data-copy="Codex implementation prompt">Implement a synthetic grading pilot from the supplied assessment and teacher-reviewed rubric. Return a proposed score, the criterion, a verbatim evidence quote and any uncertainty. Keep grader inputs isolated from reference scores and peer predictions. Save compact outputs for separate evaluation.</blockquote>
+      <blockquote data-copy="Planning prompt">I’m piloting AI-assisted grading for Quiz 01 Q5b. Use the supplied amusement-park question, key, and workshop response. Help me decide what evidence earns the point and what ambiguity needs teacher review. Draft a short brief for Codex. Include a rubric approval checkpoint, two isolated grading runs with the rubric as the only input difference, and a separate check against a teacher-verified reference.</blockquote>
+      <blockquote data-copy="Codex implementation prompt">Use the supplied Quiz 01 Q5b materials to build a one-part grading pilot. First show me the draft scoring rule for approval. After I approve it, prepare separate input-only grading contexts for B0 and B1. Both get the question, key, one-point maximum, workshop response, and the same grading prompt. Only B1 gets the rubric. Save each provisional score, verbatim evidence, rationale, and review flag before opening any reference or peer prediction. Use a separate context for evaluation.</blockquote>
     </details>
   </div>
 
   <div class="grading-step" id="1-draft-a-rubric">
     <h3 id="rubric">1. Draft a rubric</h3>
-    <blockquote data-copy="Rubric prompt">The library has 24 visitors at 3:00, 30 at 3:15 and 30 at 3:30. The question asks when people stopped coming in. The practice key says 3:15–3:30. Draft a one-point rubric and explain what the headcounts establish. Suggest two reasonable student responses and ask me which deserve credit. Test your draft rule on the keyed answer, the bare claim “You can’t tell,” and a response that explains that three people could come in and three could leave. Ask me to approve the wording before grading.</blockquote>
-    <p>Once you have discussed the rule, compare it with the <a href="rubric.md" download>example rubric</a>.</p>
+    <blockquote data-copy="Rubric prompt">Use the supplied Quiz 01 Q5b question, key, and rubric-writing guide. Read the axes and check what the plateau establishes. The key gives 1 p.m. Draft a one-point rule and show any decision I need to make about other defensible answers. Test the rule on “1 p.m.,” a bare “You can’t tell,” and an explanation that arrivals and departures can balance while occupancy stays flat. Ask me to approve the wording before using it to grade.</blockquote>
+    <p>After discussing the rule, open the <a href="rubric.md" download>teacher-approved Q5b rubric</a> and use that version for B1.</p>
     <details>
       <summary>Download the rubric-writing guides</summary>
       <ul><li><a href="teacher-rubric-guide.md" download>Teacher rubric guide</a></li><li><a href="college-board-rubric-guide.md" download>AP Precalculus scoring guide notes</a></li><li><a href="rubric-writing-guide.md" download>Combined rubric-writing guide</a></li></ul>
@@ -120,34 +121,34 @@ Synthetic response: “You can’t tell. Three people could come in and three co
 
   <div class="grading-step" id="2-propose-a-grade">
     <h3 id="propose">2. Propose a grade</h3>
-    <p>In a fresh ChatGPT chat, attach the <a href="inputs.md" download>library inputs</a> and your approved rubric, or use the <a href="rubric.md" download>example rubric</a> for practice. Save the result before opening the worked example.</p>
-    <blockquote data-copy="Provisional grade prompt">Grade the supplied synthetic response using the question, practice key and attached rubric. Return the part ID, maximum points, provisional score, a verbatim quote from the response and a short scoring reason. Flag any decision you cannot resolve from the evidence.</blockquote>
+    <p>For a rubric-guided practice run, open a fresh ChatGPT chat with the <a href="inputs.md" download>Q5b inputs</a> and the <a href="rubric.md" download>approved Q5b rule</a>. For a paired test, use the same prompt in both chats as described in the baseline section.</p>
+    <blockquote data-copy="Provisional grade prompt">Grade Q5b from the supplied Quiz 01 question, key, one-point maximum, workshop response, and teacher-approved rubric. Apply the rubric’s accepted alternatives. Give the part ID, provisional score or review flag, a verbatim quote from the response, and the rule that supports the award or deduction. Leave an uncertain score unresolved for the teacher.</blockquote>
   </div>
 
   <div class="grading-step" id="3-verify-the-evidence-and-write-feedback">
     <h3 id="verify">3. Verify the evidence and write feedback</h3>
-    <p>After saving your grade, open the <a href="worked-example.md" download>worked example</a>. Use it with your saved grade in a separate chat for review.</p>
-    <blockquote data-copy="Verification and feedback prompt">Compare my saved grade with the supplied reference. Quote the evidence that supports or changes the award. Ask me to confirm the decision, then draft one sentence of feedback for the student.</blockquote>
+    <p>After saving your predictions, open the <a href="worked-example.md" download>worked Q5b review</a>. Use it with your saved grade in a separate review chat.</p>
+    <blockquote data-copy="Verification and feedback prompt">Compare my saved Q5b grade with the supplied reference and approved rubric. Check the quote against the response. Explain whether the response distinguishes the number of people inside the park from admissions. Ask me to confirm the award, then draft one sentence of feedback grounded in the response.</blockquote>
   </div>
 
   <div class="grading-step" id="4-try-margin-annotations--optional">
     <h3 id="annotation">4. Try margin annotations</h3>
-    <p>Use the library response for text feedback. Try the PDF prompt when the facilitator supplies a synthetic handwritten page.</p>
-    <blockquote data-copy="Grading and annotation prompt">Apply the supplied teacher-approved rubric to the synthetic response. Propose a score, identify the criterion and quote the exact visible evidence. Draft a short margin comment that tells the learner what their work shows. Flag any uncertainty for the teacher.</blockquote>
-    <blockquote data-copy="Optional PDF annotation prompt">Use the saved grades and the supplied synthetic page images to make an annotated PDF. Place scores and short comments in an added margin. Highlight only the exact work being discussed. Keep the original writing readable and label unresolved parts for teacher review.</blockquote>
+    <p>Use the <a href="q5b-response.pdf" download>practice response PDF</a> to try the same evidence-and-margin workflow as the full-quiz pilot.</p>
+    <blockquote data-copy="Grading and annotation prompt">Apply the approved Q5b rule to the workshop response. Identify the provisional score, the criterion and the exact words supporting the award. Draft a short margin comment explaining what those words show about occupancy and admissions. Flag any uncertainty for the teacher.</blockquote>
+    <blockquote data-copy="Optional PDF annotation prompt">Use the saved Q5b score, evidence quote, and feedback to make an annotated copy of the supplied workshop response PDF. Highlight only the words supporting the decision. Put the score and feedback in the margin. Keep the writing readable, flag unresolved decisions, and preserve the original file.</blockquote>
   </div>
 
   <div class="grading-step" id="5-measure-the-baseline--project-checkpoint-upcoming">
     <h3 id="comparison">5. Measure the baseline</h3>
-    <p>Use the same synthetic assessment, response, key, model and settings in two fresh grading chats. Use the same prompt in both. Add the approved rubric only to B1. Save each prediction before opening the reference.</p>
-    <blockquote data-copy="Paired grading prompt">Grade the synthetic response in one pass using the supplied materials. Give the part ID, maximum points, provisional score or review flag, exact visible evidence, and a short reason. Return results in a table.</blockquote>
+    <p>Use the same Quiz 01 Q5b question, key, one-point maximum, workshop response, model and settings in two fresh grading chats. Use the same prompt in both. Add the approved rubric only to B1. Save each prediction before opening the reference. This repeats the controlled comparison on one item.</p>
+    <blockquote data-copy="Paired grading prompt">Grade Quiz 01 Q5b in one pass using only the supplied materials. Return a table row with the part ID, maximum points, provisional score or review flag, verbatim evidence from the response, and a short scoring reason.</blockquote>
     <p>In a separate evaluation chat, provide both predictions, the work, and the teacher-verified reference.</p>
-    <blockquote data-copy="Comparison prompt">Compare both predictions with the teacher-verified reference. Report exact agreement with its denominator, point error and any decisions left for review. Show one difference I can check against the visible evidence. Explain what the rubric changed and flag any decision the reference cannot resolve.</blockquote>
+    <blockquote data-copy="Comparison prompt">Compare the saved B0 and B1 predictions for Q5b with the supplied worked reference. For each run, report agreement out of one part, point error and any review flag. Quote the evidence each grader relied on. If the scores match, explain whether the rationales use the same evidence and rule.</blockquote>
   </div>
 
   <div class="grading-step" id="6-improve-one-step--after-the-baseline">
     <h3 id="improve">6. Improve one step</h3>
-    <blockquote data-copy="Improve one step prompt">Pick one failure from the baseline evidence. Change one step that could address it. Keep the other grading conditions fixed and show what changed in the next comparison. Once the design is fixed, test it on separate examples.</blockquote>
+    <blockquote data-copy="Improve one step prompt">Inspect the saved Q5b predictions for one observable error, such as misreading the plateau, overlooking the distinction between arrivals and occupancy, or quoting words that the response never used. If you find an error, propose one change and say how a fresh test could isolate it. If both predictions are sound, identify a different practice response that would test the rule more closely.</blockquote>
   </div>
 </section>
 </main>

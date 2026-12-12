@@ -1,11 +1,11 @@
-# Library exercise worked example
+# Quiz 01 · Q5b worked review
 
-This illustration was written for the workshop. Open it after saving your own proposed grade.
+Open after saving both grading predictions. This reference applies the teacher-approved Quiz 01 rule to the invented workshop response.
 
-| Part | Provisional score | Visible evidence | Reason |
+| Part | Reference score | Visible evidence | Reason |
 | --- | ---: | --- | --- |
-| L1 | 1/1 | “Three people could come in and three could leave” | The response gives a concrete way for arrivals to continue while headcount remains constant. |
+| Q5b | 1/1 | “people could still enter if the same number left” | The response explains that arrivals can continue during the plateau when departures balance them. The approved rule accepts that explanation. |
 
-**Review decision.** Confirm 1/1 under the rubric’s supported alternative. A constant count gives the net change during the interval. The response uses that distinction to explain why the key’s interpretation is only one possibility.
+**Student feedback.** Your explanation shows how a flat occupancy graph can still allow arrivals.
 
-**Student feedback.** Your example shows how a steady headcount can hide arrivals and departures. That explains why the counts alone can’t tell us when people stopped coming in.
+Compare each saved prediction with the reference. Record the score difference and any review flag. If the scores match, check whether both rationales accurately describe the evidence. A single item illustrates the procedure. It takes additional examples to measure reliability.
