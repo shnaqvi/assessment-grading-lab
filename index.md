@@ -8,6 +8,14 @@ Try a short grading exercise, compare your proposed score with a reference, and 
 
 **Workshop materials.** Open **03 Library Exercise** in the workshop folder and start with `inputs.md`. The exercise uses an invented response. Keep the worked example closed until you have saved your own grade. [Open the workshop materials in Google Drive](https://drive.google.com/drive/folders/128GmeVXb71GWdPG0baF_kiuFxNOUsHdF)
 
+## Start with plain-language grading
+
+Use the question, practice key, and synthetic response in `inputs.md`. The question is worth **1 point**.
+
+> Grade this response using the question and answer key. Give a score out of 1, explain it using the student’s words, and flag anything that needs teacher review.
+
+Save the response. Open a fresh session, add `rubric.md` to the same inputs, and repeat the prompt. Compare how each run scores the student’s explanation. Then open `rubric-writing-guide.md` in **02 Rubric Guides** to see how a teacher turns that decision into a scoring rule.
+
 ## 1. Draft a rubric
 
 Use the library question and its practice key.
